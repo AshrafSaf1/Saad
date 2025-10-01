@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ar" >
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <title>SaaD</title>
+
+</head>
+<body class="">
+    <header class="position-relative" id="header">
+        <div class="container d-flex justify-content-between flex-wrap position-relative ">
+            <a href="index.html " class="logo fs-5 fw-bold d-flex justify-content-center align-items-center ">صـــاد SaaD</a>
+            <ul class="main-nav d-flex">
+                <li><a href="#services" class="d-flex justify-content-center align-items-center position-relative ">خدماتنا</a></li>
+                <li><a href="#Catalog" class="d-flex justify-content-center align-items-center position-relative px-3">اعمالنا</a>
+                    <!-- <div class="mega-menu d-flex position-absolute gap-4">
+                        <ul class="links">
+                            <li>
+                                <a href="#watches">ساعات</a>
+                            </li>
+                            <li>
+                                <a href="#accessories">اكسسوارات</a>
+                            </li>
+                            <li>
+                                <a href="#gold">ذهب ومجوهرات</a>
+                            </li>
+                            <li>
+                                <a href="#men-supplies">مستلزمات رجالية</a>
+                            </li>
+                            <li>
+                                <a href="#women-supplies">مستلزمات نسائية</a>
+                            </li>
+                        </ul>
+                    </div> -->
+                </li>
+                <li><a href="#contact" class="d-flex justify-content-center align-items-center p-relative pl-30 pr-30">التواصل</a></li>
+            </ul>
+        </div>
+    </header>
+    
+    <section class="landing">
+        <div class="container">
+            <div class="row g-0 d-flex justify-content-between align-items-center text-center">
+                <div class="text col-12 col-sm-12 col-lg-6 fs-4">
+                    <h1 class="fw-bold d-md-flex justify-content-md-start">صـــاد</h1>
+                    <p class="d-md-flex justify-content-md-start">
+                        نُحوّل مجوهراتك إلى صور آسرة تليق بعلامتك التجارية
+                    </p>
+            
+                    <a class="btn" href="#Catalog">تصفح اعمالنا</a>
+                </div>
+                <div class="image col-12 col-sm-12 col-lg-6">
+                    <img src="img/img1.gif" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Start services -->
+    <section class="services" id="services">
+        <h2 class="main-title">
+            خدماتنا
+        </h2>
+        <div class="container overflow-hidden text-center">
+            <div class="row row-cols-2 gx-3">
+                <div class="col">
+                    <div class="box rounded-1 shadow-sm mb-5">
+                        <div id="productCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+                            <div class="carousel-inner">
+                                <div class="carousel-item">
+                                    <img src="img/6.jpg" class="d-block w-100" alt="صورة المنتج 2">
+                                </div>
+                                <div class="carousel-item active">
+                                    <img src="img/IMG_0133.png" class="d-block w-100" alt="صورة المنتج 1">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="content">
+                            <div class="title-serv d-flex justify-content-between align-items-center">
+                                <h3>التصوير التجاري</h3>
+                                <h5><a href="#Catalog">عرض الاعمال</a></h4>
+                            </div>
+                            <p class="mt-2 pt-4 text-end mb-0">
+                                صور بخلفيات بيضاء/رمادية نقية للكتالوجات
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="box rounded-1 shadow-sm mb-5">
+                        <div id="productCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+                            <div class="carousel-inner">
+                                <div class="carousel-item">
+                                    <img src="img/1.jpg" class="d-block w-100" alt="صورة المنتج 2">
+                                </div>
+                                <div class="carousel-item active">
+                                    <img src="img/A (22).png" class="d-block w-100" alt="صورة المنتج 1">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="content">
+                            <div class="title-serv d-flex justify-content-between align-items-center">
+                                <h3>تصوير نمط الحياة</h3>
+                                <h5><a href="#Catalog">عرض الاعمال</a></h4>
+                            </div>
+                            <p class="mt-2 pt-4 text-end mb-0">
+                                صور بخلفيات ملونة لاستخدامها في السوشيال ميديا
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- End services -->
+
+     <!-- Start Catalog -->
+
+     <section class="Catalog " id="Catalog">
+        <div class="text-center">
+            <!-- Nav Tabs -->
+            <ul class="nav nav-tabs justify-content-center shadow-sm mb-5" id="myTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="watches-tab" data-bs-toggle="tab" data-bs-target="#watches" type="button"
+                        role="tab">
+                        ساعات
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="accessories-tab" data-bs-toggle="tab" data-bs-target="#accessories" type="button"
+                        role="tab">
+                        اكسسوارات
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="gold-tab" data-bs-toggle="tab" data-bs-target="#gold" type="button" role="tab">
+                        ذهب ومجوهرات
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="men-tab" data-bs-toggle="tab" data-bs-target="#men" type="button" role="tab">
+                        مستلزمات رجالية
+                    </button>
+                </li>
+                <!-- <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="women-tab" data-bs-toggle="tab" data-bs-target="#women" type="button" role="tab">
+                        مستلزمات نسائية
+                    </button>
+                </li> -->
+            </ul>
+            
+            <!-- Tab Content -->
+            <div class="tab-content p-4" id="myTabContent" style="margin:auto;">
+                <div class="tab-pane fade show active" id="watches" role="tabpanel">
+                    <div class="row row-cols-2 row-cols-sm-2 row-cols-md-4 g-3">
+                        <div class="col"><img src="img/IMG_1629.png" alt="صورة 1" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/IMG_1432.png" alt="صورة 2" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/15.jpg" alt="صورة 3" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/16.jpg" alt="صورة 4" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/c (5).png" alt="صورة 5" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/DSC_0020.png" alt="صورة 6" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/DSC_9691.png" alt="صورة 7" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/IMG_1992.png" alt="صورة 8" class="img-fluid popup-img"></div>
+                    </div>
+                </div>
+            
+                <div class="tab-pane fade" id="accessories" role="tabpanel">
+                    <div class="row row-cols-2 row-cols-sm-2 row-cols-md-4 g-3">
+                        <div class="col"><img src="img/1.jpg" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/3.jpg" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/b (3).png" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/6.png" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/A (30).jpg" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/A (15).jpg" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/d (4).png" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/d (5).png" alt="" class="img-fluid popup-img"></div>
+                    </div>
+                </div>
+            
+                <div class="tab-pane fade" id="gold" role="tabpanel">
+                    <div class="row row-cols-2 row-cols-sm-2 row-cols-md-4 g-3">
+                        <div class="col"><img src="img/13.png" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/12.png" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/a (3).png" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/a (5).png" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/A (67).jpg" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/99.jpg" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/10.png" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/16.png" alt="" class="img-fluid popup-img"></div>
+                    </div>
+                </div>
+            
+                <div class="tab-pane fade" id="men" role="tabpanel">
+                    <div class="row row-cols-2 row-cols-sm-2 row-cols-md-4 g-3">
+                        <div class="col"><img src="img/a (1).png" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/a (2).png" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/a (7).png" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/27.jpg" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/A (58).png" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/A (57).png" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/4.png" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/5.png" alt="" class="img-fluid popup-img"></div>
+                    </div>
+                </div>
+<!--             
+                <div class="tab-pane fade" id="women" role="tabpanel">
+                    <div class="row row-cols-2 row-cols-sm-2 row-cols-md-4 g-3">
+                        <div class="col"><img src="img/8.jpg" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/b (5).png" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/A (30).jpg" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/A (15).jpg" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/B4.png" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/B7.png" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/IMG_0158.png" alt="" class="img-fluid popup-img"></div>
+                        <div class="col"><img src="img/IMG_0133.png" alt="" class="img-fluid popup-img"></div>
+                    </div>
+                </div> -->
+            </div>
+            
+            <!-- نافذة منبثقة واحدة فقط -->
+            <div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                    <div class="modal-content bg-transparent border-0">
+                        <div class="modal-body p-0 position-relative">
+                            <!-- زر إغلاق -->
+                            <button type="button" class="btn-close position-absolute top-0 end-0 m-2 bg-light rounded"
+                                data-bs-dismiss="modal" aria-label="إغلاق"></button>
+                            <!-- زر السابق -->
+                            <button id="prevBtn" type="button"
+                                class="btn btn-light position-absolute start-0 top-50 translate-middle-y ms-2">◀</button>
+                            <!-- الصورة -->
+                            <img id="modalImage" src="" alt="" class="w-100 rounded" style="max-height:80vh; object-fit:contain;">
+                            <!-- زر التالي -->
+                            <button id="nextBtn" type="button"
+                                class="btn btn-light position-absolute end-0 top-50 translate-middle-y me-2">▶</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <script>
+                document.addEventListener('DOMContentLoaded', function () {
+                    const imgs = Array.from(document.querySelectorAll('.popup-img'));
+                    const modalEl = document.getElementById('imageModal');
+                    const modalImage = document.getElementById('modalImage');
+                    const prevBtn = document.getElementById('prevBtn');
+                    const nextBtn = document.getElementById('nextBtn');
+                    const bsModal = new bootstrap.Modal(modalEl);
+
+                    let currentIndex = 0;
+
+                    function showImage(index) {
+                        currentIndex = (index + imgs.length) % imgs.length;
+                        modalImage.src = imgs[currentIndex].src;
+                        modalImage.alt = imgs[currentIndex].alt;
+                        bsModal.show();
+                    }
+
+                    imgs.forEach((img, idx) => {
+                        img.style.cursor = "zoom-in";
+                        img.addEventListener('click', () => showImage(idx));
+                    });
+
+                    prevBtn.addEventListener('click', () => showImage(currentIndex - 1));
+                    nextBtn.addEventListener('click', () => showImage(currentIndex + 1));
+
+                    document.addEventListener('keydown', (e) => {
+                        if (!modalEl.classList.contains('show')) return;
+                        if (e.key === 'ArrowLeft') showImage(currentIndex - 1);
+                        if (e.key === 'ArrowRight') showImage(currentIndex + 1);
+                    });
+
+                    modalEl.addEventListener('hidden.bs.modal', () => { modalImage.src = ''; });
+                });
+            </script>
+        </div>
+    </section>
+
+    <!-- Start Catalog -->
+
+    <!-- Start color -->
+    
+    <section class="test color">
+    </section>
+    
+    <!-- End color -->
+    
+    <!-- Start white -->
+    
+    <section class="white">
+    
+    </section>
+    
+    <!-- End white -->
+
+    <!-- Start footer -->
+
+    <footer class="contact " id="contact">
+        <div class="container">
+            <div class="row g-0 d-flex justify-content-between align-items-end text-center text-md-end">
+                <div class="text col-12 col-md-8">
+                    <h3 class="fw-bold fs-1">صـــاد SaaD</h3>
+                    <p class="text">
+                        نحن نُحوّل مجوهراتك إلى صور آسرة تجذب عملائك. تخصصنا هو التقاط الدقة والتألق بأعلى جودة عرض للمتاجر الإلكترونية
+                        والكتالوجات
+                        يمكنك التواصل معنا والاستفسار عن عروض الاسعار عبر الأرقم الموجود
+                    </p>
+            
+                    <!-- <ul class="social">
+                                <li>
+                                    <a href="#" class="facebook">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="twitter">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="youtube">
+                                        <i class="fab fa-youtube"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                    
+                            <a class="btn">تصفح اعمالنا</a> -->
+                </div>
+                <div class="loc col-12 col-md-4">
+                    <div class="line d-flex align-items-center">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div class="info">الممكلة العربية السعودية - جدة</div>
+                    </div>
+                    <div class="line d-flex align-items-center">
+                        <i class="fa-solid fa-phone-volume"></i>
+                        <div class="info">
+                            <span>0553076950 - 0534027300</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <p class="copyright text-center m-0 py-3">Made By <span>A.Safwan</span></p>
+    </footer>
+
+    <!-- End footer -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/all.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
